@@ -1,0 +1,11 @@
+tissue,iou,dice,ssim,scale
+high_density,0.0,0.0,0.0008,0.75
+mid_density,0.0001,0.0,0.0015,0.75
+high_density,0.0001,0.0,0.0022,0.5
+mid_density,0.0002,0.0001,0.0039,0.5
+high_density,0.0001,0.0001,0.0035,0.25
+mid_density,0.0004,0.0002,0.0056,0.25
+high_density,0.0003,0.0002,0.004,0.125
+mid_density,0.0009,0.0005,0.0044,0.125
+high_density,0.0007,0.0003,0.0046,0.0625
+mid_density,0.0018,0.001,0.0032,0.0625

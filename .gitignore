@@ -1,0 +1,19 @@
+# Python / Jupyter
+.venv/
+venv/
+kpsd_env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dataset (download separately, see data/README.md)
+data/*
+!data/README.md
+
+# Generated archive
+results_kelompok14.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

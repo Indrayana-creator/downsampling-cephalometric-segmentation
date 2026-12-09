@@ -1,0 +1,17 @@
+method,tissue,factor,chi2,p_value,mean_rank_area,mean_rank_bicubic,mean_rank_bilinear,mean_rank_nearest
+kmeans,high_density,2,179.0433,0.0,2.155,2.5325,2.155,3.1575
+kmeans,high_density,4,716.475,0.0,1.765,2.385,1.9075,3.9425
+kmeans,high_density,8,899.451,0.0,1.3975,2.62,1.9825,4.0
+kmeans,high_density,16,1071.8507,0.0,1.09,2.7888,2.1212,4.0
+kmeans,mid_density,2,171.79,0.0,2.165,2.5225,2.165,3.1475
+kmeans,mid_density,4,667.467,0.0,1.83,2.3175,1.9425,3.91
+kmeans,mid_density,8,828.21,0.0,1.5175,2.4775,2.0075,3.9975
+kmeans,mid_density,16,1015.083,0.0,1.16,2.7125,2.1275,4.0
+multiotsu,high_density,2,849.23,0.0,1.68,2.8225,1.68,3.8175
+multiotsu,high_density,4,989.463,0.0,1.6275,2.8625,1.51,4.0
+multiotsu,high_density,8,1114.275,0.0,1.1,2.9125,1.9875,4.0
+multiotsu,high_density,16,1167.717,0.0,1.0125,2.9425,2.045,4.0
+multiotsu,mid_density,2,744.09,0.0,1.7475,2.74,1.7475,3.765
+multiotsu,mid_density,4,980.211,0.0,1.48,2.8425,1.6775,4.0
+multiotsu,mid_density,8,1061.607,0.0,1.1825,2.8675,1.95,4.0
+multiotsu,mid_density,16,1148.331,0.0,1.0325,2.92,2.0475,4.0

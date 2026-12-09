@@ -1,0 +1,11 @@
+method,factor,pixels,time_ms
+kmeans,1,3974400.0,462.54
+kmeans,2,993600.0,669.84
+kmeans,4,248400.0,622.4
+kmeans,8,62100.0,402.77
+kmeans,16,15525.0,228.79
+multiotsu,1,3974400.0,130.66
+multiotsu,2,993600.0,32.28
+multiotsu,4,248400.0,8.54
+multiotsu,8,62100.0,2.88
+multiotsu,16,15525.0,2.46
